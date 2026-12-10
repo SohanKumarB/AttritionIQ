@@ -18,3 +18,5 @@ backend/artifacts/evaluation.json
 .DS_Store
 .vscode/
 .idea/
+
+backend/artifacts/*.b64
