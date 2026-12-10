@@ -1,0 +1,1 @@
+"""AttritionIQ FastAPI application package."""
